@@ -1,0 +1,57 @@
+/* =============================================================
+   ROUSE AGENCY - Design Tokens
+   ============================================================= */
+
+:root {
+  /* ── Colors: Light ── */
+  --color-white: #ffffff;
+  --color-cream: #fbf9f5;
+  --color-cream-light: #fcf9f5;
+  --color-light-gray: #f0eeeb;
+
+  /* ── Colors: Dark ── */
+  --color-black: #000000;
+  --color-near-black: #0d0d0d;
+  --color-dark-bg: #121212;
+  --color-dark-gray: #212121;
+  --color-medium-gray: #454545;
+
+  /* ── Colors: Yellow ── */
+  --color-yellow-light: #ffffe6;
+  --color-yellow-medium: #ededd8;
+
+  /* ── Colors: Accent ── */
+  --color-accent: #ff542e;
+
+  /* ── Colors: Text with Opacity ── */
+  --color-text-dark-55: rgba(0, 0, 0, 0.55);
+  --color-text-light-50: rgba(255, 255, 255, 0.5);
+  --color-text-light-60: rgba(255, 255, 255, 0.6);
+  --color-text-light-70: rgba(255, 255, 255, 0.7);
+
+  /* ── Typography: Families ── */
+  --font-heading: 'DM Sans', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-brand: 'DT Getai Grotesk Display', sans-serif;
+  --font-ui: 'Satoshi', sans-serif;
+  --font-handwritten: 'Gloria Hallelujah', cursive;
+  --font-secondary: 'Inter', sans-serif;
+
+  /* ── Spacing ── */
+  --section-py-desktop: 120px;
+  --section-px-desktop: 100px;
+  --section-py-tablet: 80px;
+  --section-px-tablet: 40px;
+  --section-py-mobile: 60px;
+  --section-px-mobile: 20px;
+  --content-max-width: 1366px;
+
+  /* ── Border Radius ── */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 32px;
+  --radius-full: 400px;
+}

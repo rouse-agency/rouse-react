@@ -1,0 +1,142 @@
+/* =============================================================
+   ROUSE AGENCY - Animations
+   ============================================================= */
+
+/* ── Ticker / Marquee ── */
+.ticker {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+}
+
+.ticker__track {
+  display: flex;
+  gap: 16px;
+  animation: ticker-scroll var(--ticker-duration, 30s) linear infinite;
+  will-change: transform;
+}
+
+.ticker--reverse .ticker__track {
+  animation-direction: reverse;
+}
+
+.ticker__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-light-gray);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--color-text-dark-55);
+  flex-shrink: 0;
+}
+
+.ticker__logo {
+  height: 32px;
+  width: auto;
+  opacity: 0.5;
+  filter: grayscale(100%);
+  flex-shrink: 0;
+  padding: 0 24px;
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ── Float Animation (Light Circles) ── */
+@keyframes float-circle {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(30px, -40px) scale(1.1);
+  }
+  50% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  75% {
+    transform: translate(10px, -10px) scale(1.05);
+  }
+}
+
+/* ── Fade In on Scroll ── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Hover Effects ── */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Card Rotations (Testimonials) ── */
+.rotate-3 { transform: rotate(3deg); }
+.rotate--2 { transform: rotate(-2deg); }
+.rotate-2 { transform: rotate(2deg); }
+.rotate--3 { transform: rotate(-3deg); }
+
+/* ── Pulse animation (for live badge) ── */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* ── Services ticker (About page) ── */
+.services-ticker {
+  background: var(--color-light-gray);
+  border-radius: 12px;
+  padding: 12px 0;
+  overflow: hidden;
+}
+
+.services-ticker .ticker__track {
+  --ticker-duration: 40s;
+}
+
+.services-ticker .ticker__item {
+  border: none;
+  background: transparent;
+  color: var(--color-text-dark-55);
+  font-size: 14px;
+}
+
+/* ── Smooth reveal for sections ── */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.reveal-section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
