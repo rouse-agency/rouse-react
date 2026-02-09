@@ -15,7 +15,7 @@ export default function Hero() {
           <span className="hero__title-strong">silniejszy</span>
         </h1>
         <p className="hero__subtitle">
-          Od koncepcji po wdrożenie tworzymy spójne doświadczenia cyfrowe, które rezonują z Twoją publicznością.
+          Od koncepcji po wdrożenie tworzymy spójne doświadczenia cyfrowe, które rezonują z Twoimi klientami.
         </p>
         <Link href="/contact" className="hero__cta-btn">
           Rozpocznij projekt

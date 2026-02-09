@@ -65,6 +65,10 @@
     padding: 80px 40px;
   }
 
+  .about-section__header {
+    padding: 80px 40px 12px;
+  }
+
   .about-section__features {
     flex-direction: column;
   }

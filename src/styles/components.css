@@ -301,9 +301,16 @@
 }
 
 .btn--secondary {
-  background: transparent;
-  color: var(--color-black);
-  border: 1px solid var(--color-light-gray);
+  background: var(--color-white);
+  color: var(--color-near-black);
+  border: 1px solid #DDDFE2;
+  border-radius: 16px;
+  box-shadow:
+    0px 0.6px 0.6px -1.25px rgba(0, 0, 0, 0.11),
+    0px 2.29px 2.29px -2.5px rgba(0, 0, 0, 0.094),
+    0px 10px 10px -3.75px rgba(0, 0, 0, 0.04),
+    inset 0px -2px 0px 0px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .btn--footer {
@@ -511,25 +518,41 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  align-items: center;
+  gap: 32px;
 }
 
 .value-card__icon {
-  width: 48px;
-  height: 48px;
+  width: 60px;
+  height: 60px;
+}
+
+.value-card__icon-img {
+  width: 60px;
+  height: 60px;
+}
+
+.value-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
 
 .value-card__title {
-  font-weight: 500;
+  font-weight: 400;
   font-size: 22px;
   line-height: 1.35;
   letter-spacing: -0.02em;
+  text-align: center;
 }
 
 .value-card__desc {
   font-size: 16px;
   line-height: 1.6;
+  letter-spacing: -0.02em;
   color: var(--color-text-dark-55);
+  text-align: center;
 }
 
 /* ── Process Card ── */

@@ -7,50 +7,64 @@ import ValueCard from "@/components/cards/ValueCard";
 
 const values = [
   {
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#f0eeeb" /><path d="M16 24l6 6 10-12" stroke="#121212" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-    ),
+    icon: "/assets/images/about-icon-1.png",
     title: "Stworzone specjalnie dla Ciebie",
-    desc: "Nie robimy szablonowych rozwiązań. Każdy projekt jest unikalny i dopasowany do Twoich potrzeb i celów biznesowych.",
+    desc: "Nie robimy szablonowych rozwiązań. Każdy projekt jest dopasowany, by odzwierciedlać serce Twojej marki.",
   },
   {
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#f0eeeb" /><path d="M15 24h18M24 15v18" stroke="#121212" strokeWidth="2.5" strokeLinecap="round" /></svg>
-    ),
+    icon: "/assets/images/about-icon-2.png",
     title: "Szybka realizacja",
-    desc: "Wiemy, jak pracować szybko bez utraty jakości. Twoje projekty będą gotowe na czas, bez kompromisów.",
+    desc: "Wiemy, jak pracować szybko. Możesz oczekiwać aktualizacji co dwa dni.",
   },
   {
-    icon: (
-      <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#f0eeeb" /><path d="M14 32l8-8 5 5 7-11" stroke="#121212" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-    ),
+    icon: "/assets/images/about-icon-3.png",
     title: "Wyniki > ładne obrazki",
-    desc: "Tworzymy projekty, które przynoszą realne wyniki. Design to nie tylko estetyka — to narzędzie biznesowe.",
+    desc: "Tworzymy projekty, które nie tylko dobrze wyglądają, ale przynoszą realne, mierzalne wyniki.",
   },
 ];
 
 export default function WhyUs() {
   return (
     <motion.section
-      className="section section--gray"
+      className="section section--cream-light about-section"
       id="about"
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-15%" }}
       transition={{ duration: 0.8 }}
     >
-      <div className="section section--cream-light" style={{ borderRadius: 0, padding: "120px 100px 12px" }}>
-        <div className="section__header">
-          <Tag>Dlaczego my</Tag>
-          <h3 className="h3">Design, który dowozi</h3>
-          <p className="body-lg">Doświadcz magii, która powstaje, gdy kreatywność spotyka strategię. Oferujemy design, który naprawdę dowozi wyniki.</p>
-          <div className="section__buttons">
+      <div className="about-section__header">
+        <div className="about-section__header-content">
+          <div className="about-section__header-text">
+            <Tag>Dlaczego my</Tag>
+            <h3 className="h3">Design, który dowozi</h3>
+            <p className="body-lg">
+              Doświadcz magii, która powstaje, gdy kreatywność spotyka strategię — oto korzyści ze współpracy z nami.
+            </p>
+          </div>
+          <div className="about-section__buttons">
             <Link href="/contact" className="btn btn--medium btn--dark">Umów rozmowę</Link>
             <a href="#process" className="btn btn--medium btn--secondary">Jak to działa?</a>
           </div>
         </div>
       </div>
-      <div className="about-section__panel" style={{ background: "var(--color-cream-light)" }}>
+      <div className="about-section__panel">
+        <div className="about-section__video-card">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/assets/images/about-video-card.png"
+            alt="Intro video"
+            className="about-section__video-img"
+          />
+          <div className="about-section__video-overlay">
+            <div className="about-section__video-play">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M6 4l12 6-12 6V4z" fill="#fff" />
+              </svg>
+            </div>
+            <span className="about-section__video-label">Watch an intro</span>
+          </div>
+        </div>
         <div className="about-section__features">
           {values.map((v) => (
             <ValueCard key={v.title} {...v} />
