@@ -570,27 +570,49 @@
 .process-card {
   flex: 1;
   background: var(--color-white);
-  border-radius: var(--radius-xl);
+  border-radius: 24px;
   padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  box-shadow: 0px 1px 2px 0px rgba(20, 21, 26, 0.05);
+  border: 4px solid #E6E5E3;
+}
+
+.process-card__image-wrap {
+  background: #F5F5F5;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow:
+    0px 10px 10px -3.75px rgba(0, 0, 0, 0.05),
+    0px 2.29px 2.29px -2.5px rgba(0, 0, 0, 0.13),
+    0px 0.6px 0.6px -1.25px rgba(0, 0, 0, 0.14);
+}
+
+.process-card__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.process-card__content {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.process-card__number {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--color-accent);
-}
-
 .process-card__title {
-  font-weight: 600;
-  font-size: 20px;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.4;
 }
 
 .process-card__desc {
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.6;
+  letter-spacing: -0.02em;
   color: var(--color-text-dark-55);
 }
 

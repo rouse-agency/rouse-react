@@ -28,19 +28,19 @@ export const metrics = [
 
 export const processSteps = [
   {
-    number: "01",
     title: "Umów darmową rozmowę",
-    desc: "Zacznij od wypełnienia krótkiego formularza. Omówimy Twoje potrzeby i zaproponujemy najlepsze rozwiązanie.",
+    desc: "Zacznij od wypełnienia krótkiego formularza, podając szczegóły potrzebne do rozpoczęcia pracy nad projektem.",
+    image: "/assets/images/process-card-1-51a010.png",
   },
   {
-    number: "02",
     title: "Dodaj i ustal priorytety",
-    desc: "Określ priorytety zadań i dodaj wymagania. Wspólnie stworzymy plan działania.",
+    desc: "Określ priorytety zadań i dodaj wymagania, abyśmy mogli skupić się na tym, co najważniejsze.",
+    image: "/assets/images/process-card-2-31ddd4.png",
   },
   {
-    number: "03",
-    title: "Odbierz gotowe projekty",
-    desc: "Otrzymaj dopracowane projekty gotowe do wdrożenia. Każdy piksel na swoim miejscu.",
+    title: "Odbierz gotowe projekty \u{1F389}",
+    desc: "Otrzymaj dopracowane projekty gotowe do wdrożenia. Iterujemy, aż będziesz w pełni zadowolony.",
+    image: "/assets/images/process-card-3-73ac24.png",
   },
 ];
 

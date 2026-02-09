@@ -16,18 +16,22 @@ export default function Process() {
       viewport={{ once: true, margin: "-15%" }}
       transition={{ duration: 0.8 }}
     >
-      <div className="container">
-        <div className="section__header">
+      <div className="process__header">
+        <div className="process__header-content">
           <Tag>Proces</Tag>
-          <h3 className="h3">Jak ożywiamy Twoje pomysły</h3>
-          <p className="body-lg">Odkryj, jak nasz etapowy proces prowadzi Cię od koncepcji do gotowego projektu.</p>
+          <h3 className="h3 process__title">Jak ożywiamy Twoje pomysły</h3>
+          <p className="process__subtitle">
+            Odkryj, jak nasz etapowy proces prowadzi Cię od początkowego pomysłu do finalnego, dopracowanego produktu.
+          </p>
         </div>
+      </div>
+      <div className="process__container">
         <div className="process__cards">
           {processSteps.map((step) => (
-            <ProcessCard key={step.number} {...step} />
+            <ProcessCard key={step.title} {...step} />
           ))}
         </div>
-        <div style={{ textAlign: "center", marginTop: 48 }}>
+        <div className="process__buttons">
           <Link href="/contact" className="btn btn--medium btn--dark">Umów rozmowę</Link>
         </div>
       </div>

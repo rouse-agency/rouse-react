@@ -81,6 +81,15 @@
     padding: 60px 40px 80px;
   }
 
+  .process__header {
+    padding: 80px 40px 0;
+  }
+
+  .process__container {
+    padding: 48px 40px 80px;
+    gap: 48px;
+  }
+
   .process__cards {
     flex-direction: column;
   }
@@ -331,6 +340,24 @@
 
   .metric-card__value {
     font-size: 32px;
+  }
+
+  /* Process */
+  .process__header {
+    padding: 60px 20px 0;
+  }
+
+  .process__title {
+    font-size: 32px;
+  }
+
+  .process__container {
+    padding: 40px 20px 60px;
+    gap: 40px;
+  }
+
+  .process-card__title {
+    font-size: 24px;
   }
 
   /* FAQ */

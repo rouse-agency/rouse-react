@@ -656,13 +656,59 @@
 
 /* ── Process Section ── */
 .process {
-  background: var(--color-cream);
+  background: var(--color-cream-light);
+  padding: 0;
+}
+
+.process__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 120px 100px 0;
+}
+
+.process__header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.process__title {
+  max-width: 800px;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.process__subtitle {
+  max-width: 560px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+  color: var(--color-text-dark-55);
+}
+
+.process__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+  padding: 64px 100px 120px;
 }
 
 .process__cards {
   display: flex;
   gap: 24px;
-  margin-top: 48px;
+  width: 100%;
+}
+
+.process__buttons {
+  display: flex;
+  justify-content: center;
 }
 
 /* ── FAQ Section ── */
