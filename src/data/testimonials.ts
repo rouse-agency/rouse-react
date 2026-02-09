@@ -7,26 +7,26 @@ export interface Testimonial {
 
 export const testimonials: Testimonial[] = [
   {
-    avatar: "https://framerusercontent.com/images/1pyArhiW06CK6xkPCSZJ86VsoWQ.png",
-    text: "Jestem pod ogromnym wrażeniem wyników. Zespół dostarczył projekty, które przerosły nasze oczekiwania i znacząco wpłynęły na nasze metryki biznesowe.",
+    avatar: "/assets/images/testimonial-1.png",
+    text: "Jestem pod ogromnym wrażeniem wyników i gorąco polecam Design Studio każdemu, kto chce podnieść poziom swojej marki i obecności online.",
     author: "Justin H.",
     role: "Szef Produktu | Apex",
   },
   {
-    avatar: "https://framerusercontent.com/images/1pyArhiW06CK6xkPCSZJ86VsoWQ.png",
-    text: "Design studio sprawia, że jestem bardziej produktywny. Ich podejście do designu jest wyjątkowe i przynosi realne rezultaty.",
+    avatar: "/assets/images/testimonial-2.png",
+    text: "Design studio sprawia, że jestem bardziej produktywny i realizuje zadania w ułamku czasu. Cieszę się, że znalazłem Design studio.",
     author: "Alex",
     role: "CEO | Copy Hero",
   },
   {
-    avatar: "https://framerusercontent.com/images/1pyArhiW06CK6xkPCSZJ86VsoWQ.png",
-    text: "Design studio pomogło mojemu zespołowi osiągnąć nowe cele. Profesjonalizm i kreatywność na najwyższym poziomie.",
+    avatar: "/assets/images/testimonial-3.png",
+    text: "Design studio pomogło mojemu zespołowi i mnie trzymać się jednej linii. Wcześniej byliśmy wszędzie. Korzystanie z Design studio zdecydowanie zaoszczędziło nam czas i pieniądze.",
     author: "Maria A.",
     role: "Lider Marketingu | Cars International",
   },
   {
-    avatar: "https://framerusercontent.com/images/1pyArhiW06CK6xkPCSZJ86VsoWQ.png",
-    text: "Design studio to przełom. Zupełnie nowa jakość designu, która przynosi wymierne efekty dla naszego biznesu.",
+    avatar: "/assets/images/testimonial-4.png",
+    text: "Design studio to przełom. Zamiast tonąć w niekończącym się łańcuchu maili, jest jasna i prosta odpowiedzialność, co oznacza, że zadania naprawdę są realizowane!",
     author: "Mario W.",
     role: "Prezes | Earth",
   },

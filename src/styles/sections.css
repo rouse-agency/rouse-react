@@ -279,9 +279,12 @@
 
 .testimonials__cards {
   display: flex;
-  gap: 10px;
   justify-content: center;
   margin-top: 48px;
+}
+
+.testimonials__cards > * + * {
+  margin-left: -6px;
 }
 
 /* ── Social Proof / Logo Ticker ── */

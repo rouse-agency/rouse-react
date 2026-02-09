@@ -324,24 +324,68 @@
 
 /* ── Testimonial Card ── */
 .testimonial-card {
+  position: relative;
   flex-shrink: 0;
-  min-height: 380px;
+  width: 280px;
   background: var(--color-white);
   border-radius: var(--radius-xl);
-  padding: 32px 24px 20px 24px;
+  border: 4px solid rgba(0, 0, 0, 0.04);
+  padding: 30px 24px 20px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  justify-content: space-between;
   transition: transform 0.3s;
 }
 
+.testimonial-card__bg-image {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    170deg,
+    #e8bfa0 0%,
+    #f0c89a 25%,
+    #f2d6a4 45%,
+    #f5e2b8 65%,
+    #faf0d0 100%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+
+.testimonial-card:hover .testimonial-card__bg-image {
+  opacity: 1;
+}
+
+.testimonial-card:hover {
+  transform: rotate(0deg) scale(1.02) !important;
+  z-index: 2;
+}
+
+.testimonial-card:hover .testimonial-card__text {
+  color: var(--color-near-black);
+}
+
+.testimonial-card__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 1;
+}
+
+.testimonial-card__avatar-wrap {
+  width: 65px;
+  height: 65px;
+}
+
 .testimonial-card__avatar {
-  width: 64px;
-  height: 64px;
+  width: 65px;
+  height: 65px;
   border-radius: var(--radius-md);
   object-fit: cover;
-  transform: rotate(-4deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .testimonial-card__text {
@@ -349,18 +393,40 @@
   font-weight: 400;
   font-size: 15px;
   line-height: 1.8;
-  flex: 1;
-  min-width: 260px;
+  color: #5F5F6B;
+  cursor: default;
+}
+
+.testimonial-card__credentials {
+  position: relative;
+  margin-top: 20px;
+  z-index: 1;
 }
 
 .testimonial-card__author {
-  font-weight: 500;
+  font-weight: 400;
   font-size: 16px;
+  line-height: 1.6;
 }
 
 .testimonial-card__role {
   font-size: 13px;
   color: var(--color-text-dark-55);
+}
+
+.testimonial-card__cursor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 10;
+  cursor: default;
+  transform: translate(16px, -50%);
+  background: var(--color-near-black);
+  color: var(--color-white);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
 }
 
 /* ── Project Card (Home sticky) ── */
