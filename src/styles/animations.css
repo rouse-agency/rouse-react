@@ -7,6 +7,9 @@
   display: flex;
   overflow: hidden;
   width: 100%;
+  height: 66px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 13%, black 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, black 13%, black 88%, transparent 100%);
 }
 
 .ticker__track {
@@ -23,15 +26,39 @@
 .ticker__item {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 20px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--color-light-gray);
-  font-size: 14px;
-  font-weight: 500;
+  justify-content: center;
+  padding: 17px 16px 18px;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.55;
   white-space: nowrap;
-  color: var(--color-text-dark-55);
   flex-shrink: 0;
+}
+
+.ticker__item--dark {
+  background: var(--color-dark-gray);
+  border: 1px solid #595959;
+  color: var(--color-white);
+}
+
+.ticker__item--light {
+  background: var(--color-white);
+  border: 1px solid #E3E3E3;
+  color: var(--color-near-black);
+}
+
+.ticker__item--icon {
+  background: var(--color-white);
+  border: 1px solid #E3E3E3;
+  padding: 8px 16px;
+}
+
+.ticker__item--icon img {
+  height: 48px;
+  width: auto;
+  display: block;
 }
 
 .ticker__logo {

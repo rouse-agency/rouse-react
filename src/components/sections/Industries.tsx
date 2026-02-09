@@ -2,16 +2,27 @@
 
 import { motion } from "framer-motion";
 import Tag from "@/components/ui/Tag";
-import { industries } from "@/data/services";
+import { industries, type TickerItem } from "@/data/services";
 
-function TickerRow({ items, duration, reverse }: { items: string[]; duration: string; reverse?: boolean }) {
+function TickerRow({ items, duration, reverse }: { items: TickerItem[]; duration: string; reverse?: boolean }) {
   const doubled = [...items, ...items];
   return (
     <div className={`ticker${reverse ? " ticker--reverse" : ""}`} style={{ "--ticker-duration": duration } as React.CSSProperties}>
       <div className="ticker__track">
-        {doubled.map((item, i) => (
-          <span key={i} className="ticker__item">{item}</span>
-        ))}
+        {doubled.map((item, i) => {
+          if (item.type === "icon") {
+            return (
+              <span key={i} className="ticker__item ticker__item--icon">
+                <img src={item.src} alt="" />
+              </span>
+            );
+          }
+          return (
+            <span key={i} className={`ticker__item ticker__item--${item.type}`}>
+              {item.text}
+            </span>
+          );
+        })}
       </div>
     </div>
   );
@@ -28,16 +39,19 @@ export default function Industries() {
     >
       <div className="industries__header">
         <Tag>Branże</Tag>
-        <h3 className="h3">Każda branża jest inna. Mówimy językiem Twojej branży.</h3>
-        <p className="body-lg" style={{ color: "var(--color-text-dark-55)", maxWidth: 600 }}>
-          Bez względu na Twoją dziedzinę, nasze doświadczenie obejmuje wiele branż. Wiemy, co działa i co przynosi rezultaty.
-        </p>
+        <div className="industries__header-text">
+          <h3 className="h3 industries__title">Każda branża jest inna. <span className="industries__title-strong">Mówimy językiem Twojej branży.</span></h3>
+          <p className="industries__subtitle">
+            Bez względu na Twoją dziedzinę, nasze doświadczenie obejmuje wiele branż, dzięki czemu rozumiemy Twoje specyficzne potrzeby i wyzwania.
+          </p>
+        </div>
       </div>
       <div className="industries__tickers">
         <TickerRow items={industries.row1} duration="40s" />
         <TickerRow items={industries.row2} duration="25s" reverse />
         <TickerRow items={industries.row3} duration="50s" />
       </div>
+      <div className="industries__border" />
     </motion.section>
   );
 }

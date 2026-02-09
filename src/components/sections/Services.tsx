@@ -6,6 +6,20 @@ import Tag from "@/components/ui/Tag";
 import MetricCard from "@/components/cards/MetricCard";
 import { offerings, metrics } from "@/data/services";
 
+function CheckIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path
+        d="M3.75 9L7.5 12.75L14.25 6"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export default function Services() {
   return (
     <motion.section
@@ -16,30 +30,40 @@ export default function Services() {
       viewport={{ once: true, margin: "-15%" }}
       transition={{ duration: 0.8 }}
     >
-      <div className="container">
-        <div className="section__header">
+      <div className="services__header">
+        <div className="services__header-content">
           <Tag>Usługi</Tag>
-          <h3 className="h3">Twoja wizja, udoskonalona designem</h3>
-          <p className="body-lg">Doświadcz kompleksowych usług designu, które przekształcą Twoją markę i przyniosą realne wyniki.</p>
-          <Link href="/contact" className="btn btn--medium btn--dark">Umów rozmowę</Link>
+          <h3 className="h3 services__title">Twoja wizja, udoskonalona designem</h3>
+          <p className="services__subtitle">
+            Doświadcz kompleksowych usług designu, które pomagają Ci się wyróżnić i osiągnąć cele biznesowe.
+          </p>
         </div>
+        <Link href="/contact" className="btn btn--medium btn--dark">Umów rozmowę</Link>
+      </div>
 
-        <div className="services__offerings">
-          <div className="offerings__header">
-            <h4 className="h-extra">Twój kompleksowy partner kreatywny.</h4>
-            <p className="body-md" style={{ color: "var(--color-text-dark-55)", marginTop: 8 }}>
-              Od pomysłu po realizację, obejmujemy każdy aspekt podróży Twojej marki.
-            </p>
-          </div>
-          <div className="offerings__list">
-            {offerings.map((title) => (
-              <div key={title} className="offerings__item">
-                <span className="offerings__item-title">{title}</span>
-                <svg className="offerings__item-arrow" viewBox="0 0 20 20" fill="none">
-                  <path d="M5 10h10m-4-4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </div>
-            ))}
+      <div className="services__panel">
+        <div className="services__desktop">
+          <div className="services__desktop-bg" />
+          <div className="services__desktop-content">
+            <div className="services__desktop-text">
+              <h4 className="services__desktop-title">
+                Twój kompleksowy partner{"\n"}kreatywny.
+              </h4>
+              <p className="services__desktop-desc">
+                Od pomysłu po realizację, obejmujemy każdy aspekt podróży Twojej marki. Nasz zespół dostarcza wszystkie usługi, których potrzebujesz do budowy i rozwoju.
+              </p>
+            </div>
+            <div className="services__offerings-list">
+              {offerings.map((title) => (
+                <div key={title} className="services__offering-item">
+                  <CheckIcon />
+                  <span>{title}</span>
+                </div>
+              ))}
+            </div>
+            <Link href="/contact" className="services__desktop-btn">
+              Book a call
+            </Link>
           </div>
         </div>
 

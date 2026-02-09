@@ -441,10 +441,16 @@
   width: 100%;
   background: var(--color-dark-bg);
   border-radius: var(--radius-xl);
-  padding: 32px 24px 24px 24px;
+  padding: 31px 23px 23px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 31px;
+  box-shadow:
+    0px -88px 158px -2.5px rgba(0, 0, 0, 0.1),
+    0px -48px 87px -2.19px rgba(0, 0, 0, 0.1),
+    0px -28px 51px -1.88px rgba(0, 0, 0, 0.1),
+    0px -17px 31px -1.56px rgba(0, 0, 0, 0.1),
+    0px -11px 19px -1.25px rgba(0, 0, 0, 0.1);
 }
 
 .project-card__tags {
@@ -453,17 +459,22 @@
 }
 
 .project-card__tag {
-  padding: 6px 14px;
+  padding: 0 10px;
+  height: 31px;
+  display: flex;
+  align-items: center;
   border-radius: var(--radius-2xl);
-  background: rgba(255, 255, 255, 0.08);
-  font-size: 13px;
-  color: var(--color-text-light-60);
+  border: 1px solid var(--color-white);
+  background: transparent;
+  font-size: 12.5px;
+  letter-spacing: -0.02em;
+  color: var(--color-white);
 }
 
 .project-card__title {
   font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: 44px;
+  font-weight: 400;
+  font-size: 42px;
   line-height: 1.15;
   letter-spacing: -0.01em;
   color: var(--color-white);
@@ -471,7 +482,7 @@
 
 .project-card__image {
   width: 100%;
-  height: 600px;
+  height: 576px;
   object-fit: cover;
   border-radius: 13px;
 }
@@ -586,24 +597,32 @@
 /* ── Metric Card ── */
 .metric-card {
   flex: 1;
-  background: var(--color-white);
-  border-radius: var(--radius-xl);
-  padding: 32px 24px;
-  text-align: center;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 15px;
+  padding: 0 10px;
+  text-align: center;
 }
 
 .metric-card__value {
-  font-weight: 600;
+  font-weight: 400;
   font-size: 44px;
   line-height: 1.15;
   letter-spacing: -0.01em;
 }
 
 .metric-card__label {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+}
+
+.metric-card__desc {
   font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: -0.02em;
   color: var(--color-text-dark-55);
 }
 

@@ -74,7 +74,7 @@ export default function CaseStudyTemplate({ project }: { project: Project }) {
             text={project.testimonial.text}
             author={project.testimonial.author}
             role={project.testimonial.role}
-            rotation="rotate-2"
+            rotation={2}
           />
         </div>
       </motion.section>

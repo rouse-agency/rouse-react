@@ -1,15 +1,29 @@
 export const offerings = [
-  "Projektowanie stron internetowych",
-  "Branding i identyfikacja wizualna",
-  "Projektowanie produktów cyfrowych",
-  "Projektowanie aplikacji mobilnych",
-  "UI/UX Design",
+  "Branding & visual identity",
+  "User experience analysis",
+  "Digital product design",
+  "Cross platform mobile apps",
+  "Responsive development",
+  "Component libraries",
+  "Creative copywriting",
 ];
 
 export const metrics = [
-  { value: "15 mln zł+", label: "Nasi klienci pozyskali" },
-  { value: "97%", label: "Wskaźnik sukcesu" },
-  { value: "5 lat", label: "Na rynku" },
+  {
+    value: "15 mln zł+",
+    label: "Nasi klienci pozyskali",
+    desc: "Wspieramy startupy i przedsiębiorstwa w pozyskaniu ponad 15 milionów złotych finansowania.",
+  },
+  {
+    value: "97%",
+    label: "Wskaźnik sukcesu",
+    desc: "Konsekwentnie dostarczamy wyjątkowe wyniki, które przekraczają oczekiwania klientów.",
+  },
+  {
+    value: "5 lat",
+    label: "Na rynku",
+    desc: "Pół dekady kształtowania cyfrowych doświadczeń i napędzania wzrostu biznesu.",
+  },
 ];
 
 export const processSteps = [
@@ -30,10 +44,35 @@ export const processSteps = [
   },
 ];
 
-export const industries = {
-  row1: ["Technologia", "E-commerce", "Fintech", "Zdrowie", "Edukacja", "SaaS", "Startup", "Real Estate"],
-  row2: ["Marketing", "Retail", "Automotive", "Gastronomia", "Media", "Sport", "Non-profit", "B2B"],
-  row3: ["Moda", "Turystyka", "Logistyka", "Produkcja", "Prawo", "Architektura", "HR Tech", "Fitness"],
+export type TickerItem =
+  | { type: "light"; text: string }
+  | { type: "dark"; text: string }
+  | { type: "icon"; src: string };
+
+export const industries: { row1: TickerItem[]; row2: TickerItem[]; row3: TickerItem[] } = {
+  row1: [
+    { type: "light", text: "Restaurants" },
+    { type: "light", text: "Homebuilders" },
+    { type: "light", text: "Medical tech" },
+    { type: "light", text: "SaaS" },
+    { type: "dark", text: "Automotive" },
+    { type: "icon", src: "/assets/images/ticker-icon-1-3123b7.png" },
+  ],
+  row2: [
+    { type: "light", text: "Influencers" },
+    { type: "dark", text: "Real estate" },
+    { type: "light", text: "Web3 / Crypto" },
+    { type: "light", text: "Micro SaaS" },
+    { type: "light", text: "Hardwaare" },
+  ],
+  row3: [
+    { type: "light", text: "Agencies" },
+    { type: "light", text: "Agriculture" },
+    { type: "dark", text: "Courses" },
+    { type: "light", text: "Developer tools" },
+    { type: "light", text: "Legal" },
+    { type: "icon", src: "/assets/images/ticker-icon-2-73723b.png" },
+  ],
 };
 
 export const logoTickerImages = [
